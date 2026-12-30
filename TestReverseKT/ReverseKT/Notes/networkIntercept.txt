@@ -1,0 +1,36 @@
+1. What is network interception?
+Whenever a browser communicates with a backend, two things happen:
+Browser / Frontend:
+User performs an action
+HTTP Request:
+Request interception:
+page.route()
+Backend / API:
+Processes the request
+HTTP Response:
+Response monitoring: page.on("response")
+Browser receives response:
+Frontend updates the UI
+
+Network interception allows us to inspect, modify, block, or mock network traffic during
+automation.
+
+
+Method	                           Purpose
+"page.on(""request"")"	           Monitor outgoing requests
+"page.on(""response"")"	           Monitor incoming responses
+page.expect_response()	           Wait for a specific response
+response.status	                   Get HTTP status
+response.url	                   Get response URL
+response.json()	                   Read JSON response
+response.headers	               Read response headers
+route.continue_()	               Sends request to actual backend
+route.abort()	                   Blocks request
+route.fulfill()	                   Provides a response directly
+route.fetch()	                   Sends request and retrieves actual backend response
+
+re.search()	Searches for a pattern in a string
+"r""<title>(.*?)</title>"""	Pattern to find the HTML title
+original_body	Complete HTML response
+re.IGNORECASE	Ignores uppercase/lowercase differences
+

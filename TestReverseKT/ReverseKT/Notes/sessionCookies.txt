@@ -1,0 +1,47 @@
+Session Cookies in Python:
+A session cookie is a small piece of data stored by a browser to maintain a user's authenticated
+session with a website.
+
+How session cookies work:
+1. User logs in
+Username and password are submitted.
+2. Server generates session
+Server creates a session ID and sends a cookie.
+3. Browser stores cookie
+Cookie is stored in the browser.
+4. Subsequent requests
+Browser automatically sends the cookie to the server.
+5.User remains authenticated
+
+When should you add cookies?
+You add cookies manually when:
+1. You want to simulate an existing user session.
+2. You want to bypass repeated login steps using a valid session.
+3. You want to test application behaviour with specific cookies.
+4. You want to test cookie-based authentication.
+
+
+In Playwright, "path": "/" specifies the URL path on which the cookie is available.
+What does / mean?
+"/" represents the root directory of the website.
+
+It means the cookie can be sent with requests to all paths under www.google.com.
+
+
+The cookie is available on:
+URL	                           Cookie available?
+https://www.google.com/	        Yes
+https://www.google.com/search	Yes
+https://www.google.com/images	Yes
+https://www.google.com/maps	    Yes
+
+
+"path": "/search"
+
+
+Now the cookie is scoped to /search and its subpaths.
+URL	                                Cookie available?
+https://www.google.com/	            No
+https://www.google.com/search	    Yes
+https://www.google.com/search/test	Yes
+https://www.google.com/images	    No

@@ -1,0 +1,19 @@
+
+# PyCharm
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+
+# Playwright reports
+test-results/
+playwright-report/
+
+# Environment variables
+.env
